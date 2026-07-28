@@ -385,4 +385,351 @@ ESKD 患者是否计入需预先统一：病因上 MN 仍是基础疾病，但�
 稳态近似的前提：Prevalence ≈ Incidence × Duration 需假设发病率长期稳定、人口结构变化有限，30 年跨度下该假设不完全成立，故该法应与 claims-based、原发性肾小球肾炎比例法、肾活检 LN 比例法交叉验证，而非单独使用。
 
 
+---
+
+下面对此前“膜性肾病病程参数的估算建议”进行文献补充和方法学修订。正文中的学术引用统一采用**（作者 et al., 年份）** 格式；英文部分均为重新组织后的学术性转述，而非照录文献原文。
+
+重要修订说明
+
+现有研究并未直接给出膜性肾病从确诊至“永久退出患病人群”的平均疾病持续时间。因此，不能把“20年”或“30年”表述为文献观察到的平均病程。
+20年和30年只能作为模型假设：20年可作为较保守的基础情景，30年可作为更保守的上限情景。
+FDA ODD所需要的是提交时美国境内已诊断患者的点患病人数，而不是累计发病人数。根据21 CFR §316.21，患病率是指ODD申请提交时美国境内已被诊断为该疾病或状况的人数（Electronic Code of Federal Regulations, 2026）。
+如果申请适应症是原发性膜性肾病，McGrogan等系统综述报告的成人MN发病率约为1.2/100,000人年，即12/百万人年，可以作为偏高、相对保守的发病率输入值；但该值来自多个地区研究的系统综述，并不是美国全国性主动监测数据（McGrogan et al., 2011）。
+一、中文修订稿
+膜性肾病患病持续时间的估算依据
+1. 用于患病率模型的“疾病病程”应如何定义
+
+在基于发病率推算患病率的模型中，膜性肾病的疾病持续时间不宜简单定义为“从确诊至首次完全或部分缓解的时间”，也不宜用研究的中位随访期或肾脏生存期直接替代。更适当的定义是：
+
+从膜性肾病首次确诊开始，至患者永久性退出预先规定的患病病例定义为止的平均时间。
+
+退出事件可包括：
+
+无后续复发的持久完全缓解；
+死亡；
+根据预先规定的规则，在进入不可逆终末期肾病后不再被视为当前MN病例；
+或其他经临床和监管论证的病例终止事件。
+
+FDA法规要求估计的是申请提交时已被诊断为该疾病或状况的美国患者数。因此，病例定义和退出规则应与ODD申请中的目标适应症保持一致，不应仅按患者是否曾经被诊断过MN进行无限期累计（Electronic Code of Federal Regulations, 2026）。
+
+2. 为什么不能直接从文献中取得一个“平均病程”
+
+膜性肾病具有明显的临床异质性。部分患者可以自发缓解，部分患者在治疗后达到完全或部分缓解，另一些患者则长期存在蛋白尿、发生复发或逐渐进展至慢性肾病和终末期肾病。现代综述和临床指南均将MN描述为具有缓解、持续活动、复发和肾功能进展等多种轨迹的慢性肾小球疾病，而不是具有统一终止时间的急性疾病（Ronco et al., 2021；KDIGO Glomerular Diseases Work Group, 2021；Caravaca-Fontán et al., 2022）。
+
+因此，文献中常见的以下参数均不能单独等同于患病持续时间：
+
+中位随访时间；
+至首次部分缓解的时间；
+至首次完全缓解的时间；
+5年或10年肾脏生存率；
+至终末期肾病的时间。
+
+这些指标可以用于证明MN具有长期、复发性或进展性病程，但不能直接转化为精确的平均患病持续时间。
+
+3. 自然缓解资料对病程估算的影响
+
+在一项包括328例肾病综合征型特发性MN患者的多中心回顾性队列研究中，104例患者发生自发缓解，自发缓解比例约为32%；从诊断至缓解的平均时间约为14.7个月。在达到自发缓解的患者中，约5.7%随后出现肾病综合征复发（Polanco et al., 2010）。
+
+这些结果说明，对一部分患者而言，临床活动期可能仅持续数年，而不是数十年。因此，如果在患病率模型中假定所有患者在确诊后均持续患病20年或30年，将明显高估已永久缓解患者对当前患病人数的贡献。
+
+另一方面，自发缓解仅发生于大约三分之一的研究患者，并不能代表所有MN患者。另有相当比例的患者需要接受免疫抑制治疗、持续存在蛋白尿或发生肾功能进展（Polanco et al., 2010；Ronco et al., 2021；Caravaca-Fontán et al., 2022）。 因而，也不宜将14.7个月或2年作为全部MN患者的平均疾病持续时间。
+
+4. 部分缓解和复发资料对病程估算的影响
+
+Toronto Glomerulonephritis Registry的一项研究纳入348例肾病综合征型MN患者，中位随访时间为60个月。研究期间，102例患者达到完全缓解，136例达到部分缓解，110例未达到缓解。达到部分缓解的患者中约47%随后发生复发，尽管不少复发经过进一步管理后可以再次改善（Troyanov et al., 2004）。
+
+该研究支持以下两点：
+
+首次部分缓解并不等同于疾病永久终止；
+对部分缓解患者，如果在首次缓解时即将其全部移出患病池，可能低估后续仍需要随访、治疗或再次出现肾病活动的患者人数。
+
+但是，该研究中的47%复发率特指达到部分缓解的患者，不能外推为所有MN患者的总体复发率；Polanco等报道的5.7%复发率则来自自发缓解亚组，研究人群和缓解定义不同，两项结果不应直接合并（Troyanov et al., 2004；Polanco et al., 2010）。
+
+5. 长期肾脏结局对病程估算的影响
+
+既往自然史研究总结显示，未经治疗的肾病综合征型MN患者中，完全缓解率通常约为20%–30%，而10年肾脏生存率约为60%–80%（Troyanov et al., 2004）。 此处的“肾脏生存”通常指患者尚未达到肾衰竭或终末期肾病终点，不能解释为患者仍存在活动性MN，也不能解释为患者在第10年自动退出MN患病人群。
+
+现代治疗可能进一步延长肾脏生存。在一项159例接受利妥昔单抗治疗的MN患者回顾性研究中，约88.1%的患者达到完全或部分缓解；达到部分缓解和完全缓解的中位时间分别约为6.8个月和22.6个月。研究估计的5年和10年肾脏生存率分别为97.0%和95.4%（Vargas-Brochero et al., 2025）。
+
+这些资料表明，许多患者在诊断后可以长期存活并维持肾功能，但并不能据此认定所有患者在整个生存期内均应作为当前活动性MN病例计入。该研究为单中心回顾性队列，且仅分析接受利妥昔单抗治疗的患者，因此其长期肾脏生存率不宜直接用于推导美国普通MN患者的平均患病持续时间（Vargas-Brochero et al., 2025；van de Logt and Wetzels, 2025）。
+
+二、推荐的病程建模方法
+1. 最可靠的方法：使用多状态模型，而不是单一固定病程
+
+如果能够获得足够数据，建议把MN患者划分为若干状态：
+
+活动性MN；
+部分缓解；
+完全缓解但仍在复发风险窗口；
+持久完全缓解；
+复发；
+终末期肾病；
+死亡。
+
+随后根据文献或真实世界数据为各状态设定转移概率。这样可以扣除永久缓解和死亡，同时保留部分缓解、复发和持续性疾病患者。
+
+该方法更符合MN的异质性自然史，也比简单假设每位新发患者统一患病20年或30年更有流行病学解释力。不过，现有公开研究尚不足以提供适用于全美国MN人群的完整年龄别、时间别转移矩阵，因此在ODD申请中仍可能需要使用简化的发病率–病程模型，并辅以敏感性分析（KDIGO Glomerular Diseases Work Group, 2021；Ronco et al., 2021）。
+
+2. 简化方法：发病率乘以平均患病持续时间
+
+在发病率和平均患病持续时间相对稳定的条件下，可采用近似关系：
+
+P≈I×DP \approx I \times D
+
+其中：
+
+PP = 患病率；
+II = 年发病率；
+DD = 平均患病持续时间。
+
+这一计算是稳态近似，不是严格恒等式。它隐含假设包括：
+
+发病率在相当长时期内大致稳定；
+人口年龄结构没有发生显著改变；
+疾病相关死亡、永久缓解以及迁移可由平均持续时间综合概括；
+发病率和病例定义与目标适应症一致。
+
+由于MN诊断高度依赖肾活检、血清学检查及转诊实践，各地区发病率会受病例发现与活检政策影响。McGrogan等也特别指出，各地区肾活检和转诊政策差异会影响原发性肾小球疾病发病率的观察值（McGrogan et al., 2011）。
+
+三、病程参数的推荐取值
+1. 10年：较低病程情景
+
+10年可以作为较低病程情景。其优点是与多数长期自然史研究的观察窗口相符，并且不会假定患者在首次缓解后持续数十年仍属于当前病例。
+
+但10年并不一定充分覆盖以下患者：
+
+长期部分缓解；
+持续性蛋白尿；
+多次复发；
+进展缓慢但长期未达到终末期肾病；
+在现代治疗下长期存活并持续接受疾病监测的患者。
+
+因此，10年不应被描述为已证实的平均病程，也不宜作为“最保守”的ODD估算。
+
+2. 20年：建议的基础保守情景
+
+20年可用作基础保守情景，其理由是MN可以持续多年，并存在部分缓解、复发、慢性肾病和肾功能进展等长期轨迹（Troyanov et al., 2004；Ronco et al., 2021；Caravaca-Fontán et al., 2022）。
+
+然而必须注明：
+
+20年不是文献直接报告的平均MN疾病持续时间，而是用于避免低估长期患病者的保守建模假设。
+
+该情景仍可能高估真实患病人数，因为它假定每一年度新诊断患者平均在患病池中保留20年，而没有明确扣除早期永久缓解和死亡。
+
+3. 30年：更保守的上限情景
+
+如果必须在一个范围中选择更保守的数字，建议选择30年作为上限敏感性分析。在ODD罕见病论证中，较长病程会产生较高的患病人数，因此较能防止因低估疾病持续时间而人为压低患者数量。
+
+30年情景可包含：
+
+长期持续蛋白尿患者；
+部分缓解但未达到持久完全缓解者；
+发生一次或多次复发者；
+进展为慢性肾病或终末期肾病者；
+治疗后长期存活且仍需要MN特异性监测者。
+
+但30年并非由某项研究直接测得，且很可能高估平均患病持续时间，因为部分患者在确诊后数年内自发缓解或治疗后达到持久缓解（Polanco et al., 2010；Vargas-Brochero et al., 2025）。
+
+因此推荐表述为：
+
+A conservative upper-bound prevalence-duration assumption of 30 years
+
+而不能表述为：
+
+The average duration of MN is 30 years.
+
+4. 40年：极端压力测试
+
+40年可以保留为极端压力测试，但不宜作为主分析。该情景相当于假设每一例新诊断患者平均在患病池中保持四十年，同时很少扣除永久缓解和死亡，对一个主要发生于中老年成年人的疾病而言，极有可能高估当前患者数。
+
+推荐表述为：
+
+An extreme upper-bound sensitivity scenario used only to test the robustness of the rare-disease conclusion.
+
+四、基于文献的患者数计算
+
+McGrogan等对1980–2010年发表的原发性肾小球肾炎发病率研究进行系统综述，报告成人膜性肾病发病率约为1.2/100,000人年，即12/百万人年（McGrogan et al., 2011）。
+
+需要注意，该值更准确地对应成人、以原发性肾小球疾病为基础的MN发病率估计，并非专门针对全美国所有年龄和全部原发性及继发性MN的全国监测结果。因此，正式ODD材料应说明其适用范围。
+
+美国人口采用2024年7月1日约340.1 million的估计值（U.S. Census Bureau, 2024）。
+
+按以下公式计算：
+
+N=I×PUS×DN = I \times P_{\mathrm{US}} \times D
+
+其中：
+
+I=12/1,000,000I=12/1,000,000 人年；
+PUS=340,100,000P_{\mathrm{US}}=340,100,000；
+DD 为假设病程。
+病程假设	方法学定位	估算美国患者人数10年	较低病程情景	40,812
+20年	基础保守情景	81,624
+30年	更保守的上限情景	122,436
+40年	极端压力测试	163,248
+
+如果要求“在病程范围内采用更保守的数字”，建议使用：
+
+12/1,000,000×340,100,000×30=122,43612/1,000,000 \times 340,100,000 \times 30 =122,436
+
+即：
+
+在12/百万人年发病率和30年保守病程假设下，美国MN患者数估计为122,436人。
+
+该估算低于200,000人，但必须与直接患病率、医疗理赔数据库或疾病登记数据进行交叉验证，不宜作为唯一证据。
+
+五、反向阈值分析
+
+如果采用12/百万人年的发病率，要使估算患者数达到200,000人，所需平均患病持续时间为：
+
+Dthreshold=200,000340,100,000×12/1,000,000≈49.0年D_{\mathrm{threshold}} = \frac{200,000} {340,100,000 \times 12/1,000,000} \approx49.0\text{年}
+
+也就是说，在未单独扣除死亡和持久缓解的简化模型中，平均患病持续时间需要达到约49年，估算人数才会达到200,000。
+
+这一结果可作为敏感性分析，但不应写成“文献证明MN不可能持续49年”。更准确的表述是：
+
+根据公开文献，尚无证据支持将美国MN患者从确诊至永久退出患病池的平均持续时间设定为接近49年；相反，自发缓解、治疗后缓解、终末期肾病及死亡均会缩短患者对点患病率的平均贡献时间（Polanco et al., 2010；Troyanov et al., 2004；Vargas-Brochero et al., 2025）。
+
+六、英文修订稿（Paraphrased Academic Draft）
+Estimation of Disease Duration for the Incidence-Based Prevalence Model
+Definition of prevalence duration
+
+For an incidence-based prevalence calculation, the duration of membranous nephropathy should represent the average period during which a newly diagnosed patient remains within the prespecified prevalent-case definition. It should not be equated with the duration of follow-up in a clinical study, the time to first remission, or renal survival.
+
+Under 21 CFR §316.21, prevalence for purposes of orphan-drug designation refers to the number of individuals in the United States who have been diagnosed with the relevant disease or condition at the time the designation request is submitted (Electronic Code of Federal Regulations, 2026). Accordingly, the duration parameter should ideally extend from initial diagnosis to permanent removal from the applicable case definition because of sustained resolution without subsequent relapse, death, or another prospectively specified endpoint.
+
+Absence of a directly observed mean disease duration
+
+The literature does not provide a single population-based estimate of the average interval from MN diagnosis to permanent exit from the prevalent population. This limitation reflects the heterogeneous clinical course of MN. Patients may experience spontaneous remission, treatment-associated remission, persistent proteinuria, recurrent disease, progressive chronic kidney disease, or kidney failure. Contemporary reviews and clinical guidance therefore characterize MN as a chronic disorder with several possible longitudinal trajectories rather than as a disease with a uniform endpoint (Ronco et al., 2021; KDIGO Glomerular Diseases Work Group, 2021; Caravaca-Fontán et al., 2022).
+
+Consequently, published measures such as median follow-up, time to partial remission, time to complete remission, or renal survival cannot be used without adjustment as estimates of prevalence duration.
+
+Evidence from spontaneous remission
+
+In a multicenter cohort of 328 patients with nephrotic syndrome due to idiopathic MN who initially received conservative management, spontaneous remission occurred in approximately 32% of patients. Among those who remitted spontaneously, the average time from diagnosis to remission was approximately 14.7 months, and subsequent nephrotic relapse was reported in approximately 5.7% (Polanco et al., 2010).
+
+These findings indicate that a meaningful proportion of patients may permanently or durably leave the active disease pool within several years. Therefore, a model that retains every incident patient as a prevalent case for several decades will overstate the contribution of patients who achieve an early sustained remission. Nevertheless, spontaneous remission was not observed in most patients in that cohort, and the remission experience of this subgroup should not be applied to the entire MN population.
+
+Evidence from partial remission and relapse
+
+The Toronto Glomerulonephritis Registry analyzed 348 patients with nephrotic MN over a median follow-up of 60 months. During follow-up, 102 patients achieved complete remission, 136 achieved partial remission, and 110 did not achieve remission. Approximately 47% of patients who reached partial remission subsequently relapsed, although many relapses were reversible with further management (Troyanov et al., 2004).
+
+These data support retaining at least some patients with partial remission within the prevalence model because the first partial remission does not necessarily mark permanent disease resolution. The 47% relapse estimate should not, however, be applied to all patients with MN because it was specific to the partial-remission subgroup. Similarly, the lower relapse frequency reported by Polanco et al. applied specifically to patients who experienced spontaneous remission, and the two estimates address different clinical populations (Troyanov et al., 2004; Polanco et al., 2010).
+
+Evidence from long-term kidney outcomes
+
+Historical series summarized in the Toronto Registry publication reported complete remission in approximately 20%–30% of untreated patients and renal survival of approximately 60%–80% at 10 years (Troyanov et al., 2004). Renal survival indicates freedom from a defined kidney-failure endpoint; it does not establish that MN remains clinically active throughout the survival period. Conversely, survival beyond 10 years also means that a 10-year observation window cannot automatically be regarded as the maximum possible duration of disease.
+
+Long-term outcomes may be more favorable in patients receiving contemporary therapy. In a retrospective cohort of 159 patients treated with rituximab, approximately 88% achieved either complete or partial remission. Median times to partial and complete clinical remission were approximately 6.8 and 22.6 months, respectively, while estimated renal survival was 97.0% at 5 years and 95.4% at 10 years (Vargas-Brochero et al., 2025). These data demonstrate prolonged survival with preserved kidney function in a treated population, but they do not establish that every surviving patient should remain classified as an active MN case. In addition, the retrospective single-center design and treatment-based patient selection limit extrapolation to the overall U.S. MN population (Vargas-Brochero et al., 2025; van de Logt and Wetzels, 2025).
+
+Recommended Duration Scenarios
+
+Because a directly observed population-average prevalence duration is unavailable, a scenario-based approach is recommended.
+
+Ten-year scenario
+
+A 10-year duration may be used as a lower-duration scenario. It is consistent with the time horizon used in several long-term outcome studies but may not capture patients with persistent proteinuria, repeated relapses, slowly progressive disease, or prolonged monitoring after incomplete remission. It should not be described as an empirically established average duration.
+
+Twenty-year scenario
+
+A 20-year duration may be used as a conservative base-case assumption. This interval is intended to accommodate prolonged proteinuria, partial remission, relapse, chronic kidney disease, and slowly progressive disease documented in the MN literature (Troyanov et al., 2004; Ronco et al., 2021; Caravaca-Fontán et al., 2022).
+
+However, the 20-year value is a modeling assumption rather than a published estimate of mean MN duration. It may overestimate true point prevalence because it does not explicitly remove patients who achieve an early sustained remission or die during the modeled interval.
+
+Thirty-year conservative upper-bound scenario
+
+If a single conservative duration must be selected, 30 years is recommended as an upper-bound sensitivity assumption. In the context of demonstrating that a disease affects fewer than 200,000 individuals, a longer duration is conservative because it produces a higher prevalence estimate.
+
+The 30-year assumption allows for patients with long-standing proteinuria, incomplete remission, recurrent disease, progressive chronic kidney disease, or kidney failure. It is deliberately longer than the follow-up duration available in most MN cohorts. It should therefore be presented as a protective modeling assumption and not as an observed average duration.
+
+The recommended wording is:
+
+A 30-year prevalence duration was applied as a conservative upper-bound modeling assumption. This value was not derived as an observed mean duration from a single epidemiologic study. Rather, it was selected to reduce the possibility of underestimating prevalence among patients with persistent, relapsing, or progressive MN.
+
+Forty-year extreme sensitivity scenario
+
+A 40-year duration may be evaluated as an extreme stress test. It is likely to overestimate current prevalence because it effectively retains many patients in the disease pool long after sustained remission or death would be expected to occur. This scenario should not be used as the primary estimate.
+
+Incidence-Based Calculation
+
+A systematic review of primary glomerulonephritis epidemiology reported an adult MN incidence of approximately 1.2 per 100,000 person-years, equivalent to 12 cases per million person-years (McGrogan et al., 2011). Because the review synthesized studies from several geographic regions and was sensitive to differences in referral and biopsy practice, this estimate should not be characterized as a direct nationwide U.S. surveillance rate.
+
+Using a U.S. population of approximately 340.1 million as of July 1, 2024 (U.S. Census Bureau, 2024), the estimated number of prevalent cases is calculated as follows:
+
+Estimated prevalent cases=annual incidence×U.S. population×assumed prevalence duration\text{Estimated prevalent cases} = \text{annual incidence} \times \text{U.S. population} \times \text{assumed prevalence duration}
+
+At an incidence of 12 per million person-years:
+
+10-year duration: approximately 40,812 patients;
+20-year duration: approximately 81,624 patients;
+30-year duration: approximately 122,436 patients;
+40-year duration: approximately 163,248 patients.
+
+Using the conservative 30-year scenario:
+
+12/1,000,000×340,100,000×30=122,43612/1,000,000 \times340,100,000 \times30 = 122,436
+
+Thus, the incidence-based model yields an estimated 122,436 U.S. patients under the conservative 30-year duration assumption.
+
+A reverse-threshold analysis shows that, at an incidence of 12 per million person-years, an average duration of approximately 49 years would be required for the estimated population to reach 200,000 patients. This calculation does not independently deduct sustained remission or mortality and should therefore be interpreted as a mathematical stress test rather than as an estimate of actual MN duration.
+
+七、建议放在ODD申请中的备注
+Note 1: Duration is modeled, not directly observed
+
+No population-based study was identified that directly estimated the mean period from initial MN diagnosis to permanent exit from the prevalent-case population. The 20-year and 30-year durations are therefore scenario-based modeling assumptions rather than empirically observed mean disease durations.
+
+Note 2: Renal survival is not synonymous with disease duration
+
+Renal survival measures freedom from a prespecified kidney-failure endpoint and does not necessarily indicate continued active MN. It was used only as supportive evidence that the clinical course may extend beyond the observation periods typically reported in remission studies.
+
+Note 3: Remission definitions must be distinguished
+
+Partial remission, complete clinical remission, immunologic remission, and sustained remission without relapse are not interchangeable. The prevalence model should specify which form of remission is considered sufficient for removal from the prevalent-case definition.
+
+Note 4: ESKD handling should be prespecified
+
+The base case should state whether patients whose kidney failure was caused by MN remain included after initiation of chronic dialysis or kidney transplantation. Continuing to include such patients is more conservative, whereas excluding them after irreversible kidney failure produces a lower estimate.
+
+Note 5: The incidence source is not U.S.-specific surveillance
+
+The incidence estimate of 1.2 per 100,000 person-years was derived from an international systematic review of primary glomerulonephritis studies and may be affected by geographic differences in biopsy indications, referral patterns, and case ascertainment (McGrogan et al., 2011).
+
+Note 6: Avoid double counting primary and secondary MN
+
+The disease definition used for the incidence input must match the proposed orphan indication. An incidence estimate for primary MN should not be applied to all MN and then multiplied again by a primary-MN proportion. If the indication is limited to primary MN, all inputs and calculations should consistently reflect primary MN.
+
+Note 7: Incidence × duration is a supporting method
+
+Because the steady-state approximation simplifies remission, recurrence, mortality, migration, and changes in diagnostic practice, the resulting estimate should be cross-validated against U.S. claims analyses, biopsy databases, or disease registries whenever such data are available.
+
+八、完整参考文献
+
+Caravaca-Fontán F, Fernández-Juárez GM, Floege J, et al. The management of membranous nephropathy—an update. Nephrology Dialysis Transplantation. 2022;37(6):1033–1042. doi:10.1093/ndt/gfab316.
+
+Electronic Code of Federal Regulations. 21 CFR §316.21. Verification of orphan-drug status. Current electronic edition. Accessed July 2026.
+
+Kidney Disease: Improving Global Outcomes Glomerular Diseases Work Group. KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases. Kidney International. 2021;100(4 Suppl):S1–S276. doi:10.1016/j.kint.2021.05.021.
+
+McGrogan A, Franssen CFM, de Vries CS. The incidence of primary glomerulonephritis worldwide: a systematic review of the literature. Nephrology Dialysis Transplantation. 2011;26(2):414–430. doi:10.1093/ndt/gfq665.
+
+Polanco N, Gutiérrez E, Covarsí A, et al. Spontaneous remission of nephrotic syndrome in idiopathic membranous nephropathy. Journal of the American Society of Nephrology. 2010;21(4):697–704. doi:10.1681/ASN.2009080861.
+
+Ronco P, Beck L, Debiec H, et al. Membranous nephropathy. Nature Reviews Disease Primers. 2021;7(1):69. doi:10.1038/s41572-021-00303-z.
+
+Troyanov S, Wall CA, Scholey JW, Miller JA, Cattran DC; Toronto Glomerulonephritis Registry Group. Idiopathic membranous nephropathy: definition and relevance of a partial remission. Kidney International. 2004;66(3):1199–1205. doi:10.1111/j.1523-1755.2004.00873.x.
+
+U.S. Census Bureau. Vintage 2024 Population Estimates: U.S. resident population as of July 1, 2024. Released December 19, 2024. U.S. population approximately 340.1 million.
+
+van de Logt AE, Wetzels JFM. Reassessing rituximab in membranous nephropathy: efficacy, limitations, and the path ahead. Kidney International Reports. 2025;10(9):2909–2911.
+
+Vargas-Brochero MJ, Lafaut E, Radhakrishnan Y, et al. Long-term outcome of adult patients with membranous nephropathy treated with rituximab. Kidney International Reports. 2025;10(8):2630–2641. doi:10.1016/j.ekir.2025.05.013.
+
+最终建议
+
+正式ODD文稿中，最稳妥的表达不是“MN的平均病程为30年”，而应该是：
+
+Published literature does not provide a directly observed population-average duration of MN. A 20-year duration was therefore evaluated as a conservative base-case assumption, and a 30-year duration was applied as a conservative upper-bound sensitivity assumption. Using the incidence estimate of 12 per million person-years reported by McGrogan et al. and a U.S. population of 340.1 million, the 30-year scenario yields an estimated 122,436 patients.
+
+这样既保留了保守性，也不会把建模假设错误表述为文献事实。
+
 
