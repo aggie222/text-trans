@@ -732,4 +732,116 @@ Published literature does not provide a directly observed population-average dur
 
 这样既保留了保守性，也不会把建模假设错误表述为文献事实。
 
+---
 
+
+以下为精简后的中英文稿，保留主要论证、计算、文内引用及必要备注。
+
+膜性肾病病程参数的估算建议
+1. 建议结论
+
+现有文献未直接报告膜性肾病（MN）从确诊至永久退出患病人群的平均时间。因此，在基于发病率估算患病率时，病程应作为情景化建模参数，不能表述为文献已证实的平均病程。
+
+建议采用：
+
+10年：较低病程情景；
+20年：保守基础情景；
+30年：更保守的上限情景；
+40年：极端敏感性分析。
+
+如果必须选取一个更保守的数字，建议使用30年。病程越长，估算患者数越高；因此，30年假设可降低低估美国MN患者数的风险。
+
+2. 病程参数的文献依据
+
+MN具有缓解、持续性蛋白尿、复发、慢性肾病和肾衰竭等多种长期轨迹，因而不存在统一的疾病终止时间（Ronco et al., 2021；KDIGO Glomerular Diseases Work Group, 2021；Caravaca-Fontán et al., 2022）。
+
+一项包括328例特发性MN患者的研究显示，约32%的患者发生自发缓解，平均至缓解时间约为14.7个月；自发缓解患者中约5.7%发生复发（Polanco et al., 2010）。这说明部分患者可在较短时间内退出活动性疾病状态，但该结果不能代表全部MN患者。
+
+Toronto Glomerulonephritis Registry纳入348例肾病综合征型MN患者，中位随访60个月。研究期间，102例达到完全缓解，136例达到部分缓解，110例未缓解；部分缓解患者中约47%发生复发（Troyanov et al., 2004）。因此，首次部分缓解不应自动视为疾病永久终止。
+
+既往自然史资料显示，未经治疗的MN患者中约20%–30%达到完全缓解，10年肾脏生存率约为60%–80%（Troyanov et al., 2004）。现代利妥昔单抗队列报告的5年和10年肾脏生存率分别为97.0%和95.4%（Vargas-Brochero et al., 2025）。但肾脏生存并不等同于活动性MN持续时间，因此这些数据只能支持MN可能具有长期病程，不能直接用于确定平均病程。
+
+3. 推荐计算
+
+McGrogan等系统综述报告，成人MN发病率约为1.2/100,000人年，即12/百万人年（McGrogan et al., 2011）。美国2024年人口约为340.1 million（U.S. Census Bureau, 2024）。
+
+计算公式为：
+
+Estimated patients=Incidence×U.S. population×Disease duration\text{Estimated patients} = \text{Incidence} \times \text{U.S. population} \times \text{Disease duration} 病程假设	方法学定位	美国患者数10年	较低情景	40,812
+20年	保守基础情景	81,624
+30年	保守上限情景	122,436
+40年	极端敏感性分析	163,248
+
+30年情景的计算为：
+
+12/1,000,000×340,100,000×30=122,43612/1,000,000 \times 340,100,000 \times 30 =122,436
+
+因此，建议在ODD申请中采用约122,436名美国患者作为保守估算。即使采用40年的极端病程，估算患者数仍约为163,248人，低于200,000人。
+
+4. 必要备注
+30年是保守建模假设，不是文献直接观察到的平均MN病程。
+首次部分缓解不一定代表永久脱离患病状态，因为部分患者可发生复发（Troyanov et al., 2004）。
+肾脏生存期不能直接等同于MN疾病持续时间。
+是否继续计算进入终末期肾病、透析或肾移植后的患者，应在病例定义中预先规定；继续计入会产生更保守的患者数。
+McGrogan等报告的发病率来自国际系统综述，并非美国全国性主动监测结果，且可能受到肾活检和转诊政策差异影响（McGrogan et al., 2011）。
+“发病率×病程”是稳态近似，应与美国医疗理赔、肾活检数据库或直接患病率研究交叉验证。
+Condensed English Draft
+Estimation of MN Disease Duration
+
+No population-based study has directly estimated the average time from diagnosis of membranous nephropathy to permanent exit from the prevalent-case population. Disease duration should therefore be treated as a scenario-based modeling parameter, rather than as an empirically established mean.
+
+MN may follow several clinical trajectories, including spontaneous or treatment-associated remission, persistent proteinuria, relapse, progressive chronic kidney disease, and kidney failure (Ronco et al., 2021; KDIGO Glomerular Diseases Work Group, 2021; Caravaca-Fontán et al., 2022).
+
+In a cohort of 328 patients with idiopathic MN, approximately 32% experienced spontaneous remission, with a mean time to remission of approximately 14.7 months. Among patients with spontaneous remission, approximately 5.7% subsequently relapsed (Polanco et al., 2010). However, these findings apply only to the subgroup achieving spontaneous remission and should not be generalized to all patients with MN.
+
+In the Toronto Glomerulonephritis Registry, 348 patients with nephrotic MN were followed for a median of 60 months. Complete remission occurred in 102 patients, partial remission in 136, and no remission in 110. Approximately 47% of patients with partial remission subsequently relapsed (Troyanov et al., 2004). Thus, initial partial remission should not be considered equivalent to permanent disease resolution.
+
+Historical studies reported complete remission in approximately 20%–30% of untreated patients and renal survival of approximately 60%–80% at 10 years (Troyanov et al., 2004). In a contemporary rituximab-treated cohort, estimated renal survival was 97.0% at 5 years and 95.4% at 10 years (Vargas-Brochero et al., 2025). Renal survival is not equivalent to active disease duration, but these findings support evaluating durations extending beyond 10 years.
+
+Recommended scenarios
+
+The following duration assumptions are recommended:
+
+10 years: lower-duration scenario;
+20 years: conservative base-case scenario;
+30 years: conservative upper-bound scenario;
+40 years: extreme sensitivity scenario.
+
+If a single conservative value is required, a 30-year prevalence duration is recommended. This value should be described as a deliberately conservative modeling assumption and not as an observed mean disease duration.
+
+A systematic review reported an adult MN incidence of approximately 1.2 per 100,000 person-years, equivalent to 12 per million person-years (McGrogan et al., 2011). Using a 2024 U.S. population of approximately 340.1 million (U.S. Census Bureau, 2024), the 30-year estimate is:
+
+12/1,000,000×340,100,000×30=122,43612/1,000,000 \times 340,100,000 \times 30 =122,436
+
+Accordingly, the conservative incidence-based estimate is approximately 122,436 U.S. patients. An extreme 40-year sensitivity analysis yields approximately 163,248 patients, which also remains below the 200,000-person threshold.
+
+Suggested regulatory wording
+
+Published literature does not provide a directly observed population-average duration of MN. A 20-year duration was therefore evaluated as a conservative base-case assumption, while a 30-year duration was applied as a conservative upper-bound sensitivity assumption. The 30-year value was selected to reduce the possibility of underestimating patients with persistent, relapsing, or progressive disease and should not be interpreted as an empirically observed mean duration. Using an incidence of 12 per million person-years and a U.S. population of 340.1 million, the 30-year scenario yields an estimated 122,436 patients.
+
+Notes
+The 30-year duration is a modeling assumption, not a directly observed epidemiologic estimate.
+Partial remission should not automatically remove a patient from the prevalent population because relapse may occur.
+Renal survival should not be used interchangeably with active MN duration.
+The handling of patients progressing to kidney failure, dialysis, or transplantation should be prespecified.
+The incidence estimate reported by McGrogan et al. was derived from an international systematic review and may be influenced by geographic differences in biopsy and referral practices.
+The incidence-duration estimate should be cross-validated using U.S. claims, biopsy, registry, or direct prevalence data.
+References
+
+Caravaca-Fontán F, Fernández-Juárez GM, Floege J, et al. The management of membranous nephropathy—an update. Nephrol Dial Transplant. 2022;37(6):1033–1042. doi:10.1093/ndt/gfab316.
+
+Electronic Code of Federal Regulations. 21 CFR §316.21. Verification of orphan-drug status.
+
+KDIGO Glomerular Diseases Work Group. KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases. Kidney Int. 2021;100(4 Suppl):S1–S276. doi:10.1016/j.kint.2021.05.021.
+
+McGrogan A, Franssen CFM, de Vries CS. The incidence of primary glomerulonephritis worldwide: a systematic review of the literature. Nephrol Dial Transplant. 2011;26(2):414–430. doi:10.1093/ndt/gfq665.
+
+Polanco N, Gutiérrez E, Covarsí A, et al. Spontaneous remission of nephrotic syndrome in idiopathic membranous nephropathy. J Am Soc Nephrol. 2010;21(4):697–704. doi:10.1681/ASN.2009080861.
+
+Ronco P, Beck L, Debiec H, et al. Membranous nephropathy. Nat Rev Dis Primers. 2021;7(1):69. doi:10.1038/s41572-021-00303-z.
+
+Troyanov S, Wall CA, Scholey JW, Miller JA, Cattran DC. Idiopathic membranous nephropathy: definition and relevance of a partial remission. Kidney Int. 2004;66(3):1199–1205. doi:10.1111/j.1523-1755.2004.00873.x.
+
+U.S. Census Bureau. Vintage 2024 Population Estimates. Released December 19, 2024.
+
+Vargas-Brochero MJ, Lafaut E, Radhakrishnan Y, et al. Long-term outcome of adult patients with membranous nephropathy treated with rituximab. Kidney Int Rep. 2025;10(8):2630–2641. doi:10.1016/j.ekir.2025.05.013.
